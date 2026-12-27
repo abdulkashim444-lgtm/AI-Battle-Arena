@@ -1,3 +1,5 @@
+> **Status: runnable simulation demo.** Agents are heuristic + random (no trained RL), matchmaking/leaderboard are in-memory simulated endpoints (no WebSockets or real multiplayer), Gemini commentary is optional via `GEMINI_API_KEY` in `.env` with honest fallback. Verified: `npm install && npm run dev` → http://localhost:3000.
+
 # 🤖 Neural Arena
 
 ## 🧠 AI-Powered Multi-Agent Battle Simulation Platform
